@@ -22,10 +22,10 @@
     "check": "npm test && npm run typecheck && npm run format:check"
   },
   "devDependencies": {
-    "@types/node": "26.6.11",
+    "@types/node": "26.6.12",
     "fflate": "0.8.4",
-    "prettier": "3.10.2",
-    "tsx": "4.23.15",
+    "prettier": "3.10.3",
+    "tsx": "4.23.16",
     "typescript": "7.0.2",
     "wasmoon": "1.16.0"
   }
