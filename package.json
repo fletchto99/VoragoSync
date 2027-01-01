@@ -25,7 +25,7 @@
     "@types/node": "26.6.12",
     "fflate": "0.8.4",
     "prettier": "3.10.3",
-    "tsx": "4.23.16",
+    "tsx": "4.23.17",
     "typescript": "7.1.2",
     "wasmoon": "1.16.0"
   }
